@@ -113,6 +113,18 @@ credit risk/
 ├── README.md
 └── requirements.txt
 ---
+## Dataset
+
+The dataset used in this project is from the **Home Credit Default Risk** dataset.
+
+Due to GitHub file size limitations, the dataset is not included in this repository.
+
+You can download it from Kaggle:
+
+https://www.kaggle.com/competitions/home-credit-default-risk/data
+
+After downloading, place the file in the following folder:
+data/application_train.csv
 
 # How to Run the Project
 
